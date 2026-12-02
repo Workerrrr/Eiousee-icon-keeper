@@ -1,6 +1,10 @@
 # Eiousee-icon-keeper
 你还在担心桌面图标被打乱不能恢复吗？赶紧来试试Eiousee-icon-keeper吧！
 
+此项目源于一次意外，我更新了显卡驱动，但是分辨率修改导致桌面图标全部被打乱
+
+### 使用Eiousee-icon-keeper快捷保存/恢复桌面图标位置
+
 ---
 
 ## 用法
