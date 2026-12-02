@@ -5,9 +5,9 @@
 
 ### 使用Eiousee-icon-keeper快捷保存/恢复桌面图标位置
 
-![img1](img/1.jpg)
+> ![img1](img/1.jpg)
 
-![img2](img/2.gif)
+> ![img2](img/2.gif)
 
 ---
 
@@ -52,3 +52,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File Setup-AutoBackup.ps1 -Remove
 - 保存后新增的图标：恢复时保留原位；保存后被删除的图标：恢复时自动跳过。
 - 恢复只调整已存在的图标，不会创建或删除任何桌面项。
 - 每次运行都会写日志 `icon-keeper.log`，出问题看日志。
+- 如果运行一次无法完全恢复全部图标位置，可以尝试运行多次恢复脚本
